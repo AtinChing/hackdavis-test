@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: #0a0a0a;
+  color: #e0e0e0;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.72rem;
+}
+
+#app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#sim-root {
+  width: 100%;
+  height: 100%;
+}
+
+#hud {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.panel {
+  position: absolute;
+  pointer-events: auto;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid #333;
+  color: #e0e0e0;
+  padding: 10px;
+  min-width: 220px;
+}
+
+#left-panel {
+  top: 12px;
+  left: 12px;
+}
+
+#api-test-panel {
+  top: 230px;
+  left: 12px;
+  min-width: 240px;
+}
+
+#right-panel {
+  top: 12px;
+  right: 12px;
+}
+
+.section-title {
+  color: #666;
+  margin: 0 0 6px;
+  font-size: 0.68rem;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+button {
+  border: 1px solid #444;
+  background: #121212;
+  color: #aaa;
+  padding: 4px 7px;
+  font: inherit;
+  cursor: pointer;
+}
+
+button.active {
+  color: #ffffff;
+  background: #2a2a2a;
+  border: 1px solid #666;
+}
+
+button:hover {
+  color: #f0f0f0;
+}
+
+#bridge-status {
+  margin-top: 8px;
+}
+
+#bridge-status.connected {
+  color: #7fe08a;
+}
+
+#joint-readout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3px;
+  margin-bottom: 8px;
+}
+
+.telemetry-line {
+  margin: 4px 0;
+  color: #e0e0e0;
+}
+
+.telemetry-value {
+  color: #999;
+}
+
+.api-test-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.api-test-row label {
+  color: #999;
+  min-width: 56px;
+}
+
+#api-action-select {
+  flex: 1;
+  border: 1px solid #444;
+  background: #121212;
+  color: #ddd;
+  font: inherit;
+  padding: 4px;
+}
+
+#api-magnitude {
+  width: 120px;
+}
+
+#api-magnitude-value {
+  color: #bbb;
+  min-width: 34px;
+  text-align: right;
+}
+
+#api-test-status {
+  color: #9ad0ff;
+  margin-top: 2px;
+}
+
+#wrist-panel {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+  pointer-events: auto;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid #333;
+  color: #e0e0e0;
+  padding: 8px;
+  text-align: center;
+}
+
+#wrist-cam {
+  width: 256px;
+  height: 256px;
+  border: 1px solid #333;
+  image-rendering: pixelated;
+  background: #000;
+}
+
+#fps-counter {
+  margin-top: 6px;
+  color: #666;
+}
